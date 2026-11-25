@@ -1,0 +1,18 @@
+{
+  "file": "rental_art.webp",
+  "cols": 5,
+  "rows": 2,
+  "cell": 280,
+  "names": [
+    "natsume",
+    "mizuki",
+    "koharu",
+    "satsuki",
+    "yurie",
+    "akiho",
+    "seira",
+    "juri",
+    "izumi"
+  ],
+  "cell_h": 400
+}
