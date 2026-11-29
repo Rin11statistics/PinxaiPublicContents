@@ -1,0 +1,37 @@
+{
+  "cols": 5,
+  "rows": 1,
+  "cell_w": 360,
+  "cell_h": 480,
+  "face_x": 0.5,
+  "face_y": 0.42,
+  "face_w": 0.36,
+  "items": [
+    {
+      "name": "ミカゲ",
+      "scale": 0.5209,
+      "top": 61
+    },
+    {
+      "name": "カガリ",
+      "scale": 0.4758,
+      "top": 64
+    },
+    {
+      "name": "マユラ",
+      "scale": 0.5488,
+      "top": 35
+    },
+    {
+      "name": "ヒオリ",
+      "scale": 0.4651,
+      "top": 27
+    },
+    {
+      "name": "ネネカ",
+      "scale": 0.51,
+      "top": 51
+    }
+  ],
+  "file": "idol_portrait.webp"
+}
