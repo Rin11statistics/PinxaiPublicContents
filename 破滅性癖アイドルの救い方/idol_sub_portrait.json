@@ -1,0 +1,40 @@
+{
+  "cols": 5,
+  "rows": 1,
+  "cell_w": 360,
+  "cell_h": 480,
+  "face_w": 0.36,
+  "items": [
+    {
+      "name": "キリカ",
+      "scale": 0.5599,
+      "face_x": 0.5,
+      "face_y": 0.411
+    },
+    {
+      "name": "サチホ",
+      "scale": 0.5804,
+      "face_x": 0.5,
+      "face_y": 0.357
+    },
+    {
+      "name": "シズノ",
+      "scale": 0.5594,
+      "face_x": 0.5,
+      "face_y": 0.287
+    },
+    {
+      "name": "ユキネ",
+      "scale": 0.5785,
+      "face_x": 0.5,
+      "face_y": 0.42
+    },
+    {
+      "name": "イサナ",
+      "scale": 0.554,
+      "face_x": 0.5,
+      "face_y": 0.42
+    }
+  ],
+  "file": "idol_sub_portrait.webp"
+}
