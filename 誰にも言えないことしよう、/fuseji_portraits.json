@@ -1,0 +1,16 @@
+{
+  "file": "fuseji_portraits.webp",
+  "cols": 7,
+  "rows": 1,
+  "cell": 320,
+  "names": [
+    "leona",
+    "saeka",
+    "shihori",
+    "arisa",
+    "minaho",
+    "ririka",
+    "suzune"
+  ],
+  "cell_h": 640
+}
